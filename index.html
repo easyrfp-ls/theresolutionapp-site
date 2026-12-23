@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Resolution App: join the waitlist</title>
+<meta name="description" content="Turn your New Year's resolution into small steps you'll actually do. Join the waitlist.">
+<meta name="theme-color" content="#fefaf0">
+<link rel="canonical" href="https://theresolutionapp.com/">
+<meta property="og:title" content="2027 ok but fr fr">
+<meta property="og:description" content="The Resolution App turns your resolution into small steps you'll actually do. Join the waitlist.">
+<meta property="og:url" content="https://theresolutionapp.com/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://theresolutionapp.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="wrap"><span class="brand"><svg viewBox="0 0 330 240" aria-hidden="true"><use href="/favicon.svg#mark"/></svg>The Resolution App</span></header>
+<main>
+<div class="wrap hero">
+ <canvas id="hero" width="1080" height="640" role="img" aria-label="A notepad with get fit crossed out for 2024, 2025 and 2026, and a hand writing: 2027, ok but fr fr"></canvas>
+ <div id="join">
+  <div id="ask">
+   <h1>This year, <mark>actually</mark> do it.</h1>
+   <p class="lead">The Resolution App turns your New Year's resolution into small steps, and helps you get back on track when you miss one.</p>
+   <form id="signup" novalidate>
+    <label class="hp" for="email">Email</label>
+    <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@email.com" aria-describedby="err" required>
+    <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+    <p class="err" id="err" role="alert"></p>
+    <button>Join the waitlist</button>
+   </form>
+   <p class="fine">We're still building it. We'll email you when it's ready, and that's it. <a href="/privacy/">Privacy</a></p>
+  </div>
+  <div id="done" hidden>
+   <h1 id="doneh" tabindex="-1">You're on <mark>the list.</mark></h1>
+   <form id="reso">
+    <label class="lead" for="resolution" style="margin-bottom:0">What's your 2027 resolution? It helps us decide what to build first.</label>
+    <input id="resolution" maxlength="200" autocomplete="off" placeholder="learn to dance (don't tell anyone)">
+    <button>Send it</button>
+   </form>
+   <p class="lead" id="thanks" role="status" hidden>Got it. Now go do one tiny piece of it today.</p>
+   <button class="link" id="share">Send this to a friend who needs it</button>
+  </div>
+ </div>
+</div>
+<section class="how"><div class="wrap">
+ <div class="row"><canvas id="steps" width="1080" height="700" role="img" aria-label="A checklist: 10 minute walk, 1 real vegetable, bed by 11"></canvas><div><h2>“Be better” isn't a plan</h2><p>Turn a vague resolution into steps small enough to do this week, and see each one add up.</p></div></div>
+ <div class="row"><canvas id="miss" width="1080" height="700" role="img" aria-label="A missed Wednesday is filled in by a make-up step"></canvas><div><h2>Missed a day? Welp.</h2><p>Pick a make-up step and you're back on track. One bad Wednesday doesn't end your year.</p></div></div>
+ <div class="row"><canvas id="friends" width="1080" height="700" role="img" aria-label="Three friends sharing the goal walk 3 times a week"></canvas><div><h2>With friends, or in secret</h2><p>Share a resolution with people who'll keep you honest. Keep the embarrassing ones to yourself.</p></div></div>
+</div></section>
+<div class="end"><div class="wrap"><h2>Let's be the people we want to be.</h2><a class="btn" href="#join" id="again">Join the waitlist</a></div></div>
+</main>
+<footer><div class="wrap">© 2026 LineLab LLC · <a href="/privacy/">Privacy</a></div></footer>
+<script src="/config.js"></script><script src="/engine.js"></script><script src="/site.js"></script>
+</body>
+</html>
