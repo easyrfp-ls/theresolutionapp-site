@@ -126,7 +126,7 @@ $('reso').addEventListener('submit', async ev => {
 });
 $('share').addEventListener('click', async () => {
   const url = 'https://theresolutionapp.com/?s=friend';
-  try { if (navigator.share) await navigator.share({ title: 'The Resolution App', text: '2027 ok but fr fr', url }); else { await navigator.clipboard.writeText(url); $('share').textContent = 'Link copied'; } }
+  try { if (navigator.share) await navigator.share({ title: 'Team Resolution', text: '2027 ok but fr fr', url }); else { await navigator.clipboard.writeText(url); $('share').textContent = 'Link copied'; } }
   catch (x) { if (x.name !== 'AbortError') $('share').textContent = 'theresolutionapp.com'; }
 });
 $('again').addEventListener('click', () => setTimeout(() => $('email').focus({ preventScroll: true }), 50));
